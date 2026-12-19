@@ -10,6 +10,17 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
 main{max-width:1040px;margin:0 auto;padding:20px 16px 48px}
+main.content{padding-top:14px}
+.topbar{background:#fff;border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1040px;margin:0 auto;padding:12px 16px}
+.topbar h1{font-size:1.35rem;margin:0}
+.topbar .h1sub{font-weight:500;color:var(--muted)}
+.chartcard{padding:12px 14px 10px}
+.charthead{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;margin-bottom:6px}
+.charthead h2{margin:0;font-size:1.1rem}
+.charthead .toggle{margin-bottom:0}
+.chartnotes{margin-top:10px}
+.sub{margin-top:1.2em}
 h1{font-size:1.6rem;line-height:1.25;margin:.2em 0 .3em}
 h2{font-size:1.2rem;margin:1.8em 0 .5em}
 .sub{color:var(--muted);margin:0 0 1.2em}
@@ -47,15 +58,51 @@ footer{margin-top:28px;color:var(--muted);font-size:.85rem}
 a{color:#1d4ed8}
 ul.src li{margin-bottom:6px}
 .callout{border-left:4px solid #93c5fd;background:#eff6ff;padding:10px 14px;border-radius:0 8px 8px 0;font-size:.93rem}
-@media (max-width:600px){h1{font-size:1.3rem} main{padding:14px 10px 36px}}
+@media (max-width:600px){
+  h1{font-size:1.3rem} main{padding:14px 10px 36px}
+  .topbar .inner{padding:8px 10px}
+  .topbar h1{font-size:1.02rem;line-height:1.3}
+  main.content{padding:8px 8px 32px}
+  .chartcard{padding:8px 8px 6px;border-radius:8px}
+  .charthead{margin-bottom:4px;gap:6px}
+  .charthead h2{font-size:.95rem}
+  .charthead .toggle button{padding:6px 11px;font-size:.86rem}
+  .chartcard .legend{font-size:.78rem;gap:3px 10px;margin:2px 0 4px}
+  .chartcard .legend i{width:16px}
+}
+@media (max-width:600px) and (max-height:700px){
+  .topbar .inner{padding:6px 10px}
+  main.content{padding-top:6px}
+}
 </style>
 </head>
 <body>
-<main>
-<h1>Residential electricity cost per kWh: Rochester, Fairport and Skaneateles, 1996–2025</h1>
+<header class="topbar"><div class="inner"><h1>Residential electricity cost per kWh <span class="h1sub">· Rochester, Fairport &amp; Skaneateles, 1996–2025</span></h1></div></header>
+<main class="content">
+<section class="card chartcard" aria-labelledby="charttitle">
+  <div class="charthead">
+  <h2 id="charttitle">Average residential delivered cost per kWh, 1996–2025</h2>
+  <div class="toggle" role="group" aria-label="Chart view">
+    <button id="btnAll" aria-pressed="true">All Utilities</button>
+    <button id="btnRge" aria-pressed="false">RG&amp;E Only</button>
+  </div>
+  </div>
+  <div class="legend" id="legend"></div>
+  <div id="chartwrap"><svg id="chart" role="img" aria-label="Line chart of residential electricity cost per kWh, 1996 to 2025"></svg><div class="tip" id="tip"></div></div>
+</section>
+
+<div class="card chartnotes">
+  <p class="note">Cents per kWh, nominal dollars. The dashed red line marks half of RG&amp;E's 2025 average (11.00¢). The Skaneateles line has gaps because the village filed the EIA short form, which has no residential breakdown, from 2012 to 2018 and from 2020 to 2025. Hover or tap the chart for yearly values.</p>
+  <div class="ctx">
+    <div><b>2026 context: RG&amp;E</b>Trailing 12 months, Sep 2025–Aug 2026: 23.88¢ (energycompany.com). Temporary RG&amp;E rates took effect June 1, 2026 (PSC Case 25-E-0379), about +$3.65/month for a 600 kWh home.</div>
+    <div><b>2026 context: Skaneateles</b>Village example bill, November 2026: $173.55 for 1,772 kWh, or 9.79¢/kWh including the purchased power adjustment. A proposed base-charge increase could bring it to about 13¢.</div>
+    <div><b>2026 context: New York State</b>Statewide residential average over the 12 months through September 2026: 28.69¢ (EIA Electric Power Monthly).</div>
+  </div>
+</div>
+
 <p class="sub">Average residential delivered cost per kWh (supply, delivery and charges combined), from EIA Form 861 utility filings, with 2026 updates.</p>
 
-<h2 style="margin-top:0">When Rochester rates were half of today's</h2>
+<h2>When Rochester rates were half of today's</h2>
 <p>Rochester (RG&amp;E) residential customers paid an average of <b>22.01¢ per kWh in 2025</b>, the latest full year in EIA's data. Half of that is 11.00¢. The last year RG&amp;E's average was at or below 11.00¢ was <b>2005, at 10.58¢</b>.</p>
 <p>Rates have kept rising in 2026. One industry site puts RG&amp;E's average at <b>23.88¢ for September 2025 through August 2026</b>. Half of that is 11.94¢, and on that basis the last year at or below half was <b>2009, at 11.52¢</b>. RG&amp;E's average stayed flat, around 11–12¢, from the mid-1990s through 2009, and in the 2010s it ranged from 12.06¢ to 14.22¢.</p>
 
@@ -65,22 +112,6 @@ ul.src li{margin-bottom:6px}
   <div class="kpi rge"><div class="v">23.88¢</div><div class="t">RG&amp;E trailing 12 months, Sep 2025–Aug 2026</div><div class="d">Half is 11.94¢. Last year at or below this level: <b>2009 (11.52¢)</b>.</div></div>
   <div class="kpi fp"><div class="v">7.80¢</div><div class="t">Fairport Electric, 2025</div><div class="d">EIA-861 residential average. About a third of RG&amp;E's 2025 average.</div></div>
   <div class="kpi sk"><div class="v">~9.8¢</div><div class="t">Skaneateles Electric, late 2026</div><div class="d">From the village's own example bill, November 2026 (9.79¢), including the purchased power adjustment.</div></div>
-</div>
-
-<h2>Average residential delivered cost per kWh, 1996–2025</h2>
-<div class="card">
-  <div class="toggle" role="group" aria-label="Chart view">
-    <button id="btnAll" aria-pressed="true">All Utilities</button>
-    <button id="btnRge" aria-pressed="false">RG&amp;E Only</button>
-  </div>
-  <div class="legend" id="legend"></div>
-  <div id="chartwrap"><svg id="chart" role="img" aria-label="Line chart of residential electricity cost per kWh, 1996 to 2025"></svg><div class="tip" id="tip"></div></div>
-  <p class="note">Cents per kWh, nominal dollars. The dashed red line marks half of RG&amp;E's 2025 average (11.00¢). The Skaneateles line has gaps because the village filed the EIA short form, which has no residential breakdown, from 2012 to 2018 and from 2020 to 2025. Hover or tap the chart for yearly values.</p>
-  <div class="ctx">
-    <div><b>2026 context: RG&amp;E</b>Trailing 12 months, Sep 2025–Aug 2026: 23.88¢ (energycompany.com). Temporary RG&amp;E rates took effect June 1, 2026 (PSC Case 25-E-0379), about +$3.65/month for a 600 kWh home.</div>
-    <div><b>2026 context: Skaneateles</b>Village example bill, November 2026: $173.55 for 1,772 kWh, or 9.79¢/kWh including the purchased power adjustment. A proposed base-charge increase could bring it to about 13¢.</div>
-    <div><b>2026 context: New York State</b>Statewide residential average over the 12 months through September 2026: 28.69¢ (EIA Electric Power Monthly).</div>
-  </div>
 </div>
 
 <h2>How Fairport and Skaneateles compare</h2>
@@ -144,7 +175,11 @@ const fmt = v => v==null ? "n/a" : v.toFixed(2) + "¢";
 
 function draw(){
   const W = Math.max(320, wrap.clientWidth), mobile = W < 600;
-  const H = mobile ? 340 : 460;
+  let H = mobile ? 340 : 460;
+  if(mobile){
+    const top = svg.getBoundingClientRect().top + window.scrollY;
+    H = Math.round(Math.max(250, Math.min(400, window.innerHeight - top - 12)));
+  }
   svg.setAttribute("viewBox", "0 0 " + W + " " + H);
   svg.innerHTML = "";
   const m = {l: mobile?36:48, r: mobile?14:24, t: mobile?34:40, b: mobile?40:46};
