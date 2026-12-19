@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Residential electricity cost per kWh: Rochester, Fairport and Skaneateles, 1996–2025</title>
+<meta name="description" content="30-year history of average residential delivered cost per kWh for Rochester (RG&amp;E), Fairport Electric, Skaneateles Electric and the New York State average, 1996–2025.">
+<style>
+:root{--rge:#1d4ed8;--fp:#059669;--sk:#d97706;--ny:#6b7280;--half:#dc2626;--ink:#111827;--muted:#4b5563;--line:#e5e7eb;--bg:#f8fafc;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+main{max-width:1040px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.6rem;line-height:1.25;margin:.2em 0 .3em}
+h2{font-size:1.2rem;margin:1.8em 0 .5em}
+.sub{color:var(--muted);margin:0 0 1.2em}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .v{font-size:1.5rem;font-weight:700}
+.kpi .t{font-weight:600;font-size:.95rem}
+.kpi .d{color:var(--muted);font-size:.85rem;margin-top:4px}
+.kpi.rge .v{color:var(--rge)} .kpi.fp .v{color:var(--fp)} .kpi.sk .v{color:var(--sk)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.toggle{display:inline-flex;border:1px solid #cbd5e1;border-radius:8px;overflow:hidden;margin-bottom:10px}
+.toggle button{border:0;background:#fff;padding:8px 14px;font:inherit;font-size:.92rem;cursor:pointer;color:var(--ink)}
+.toggle button+button{border-left:1px solid #cbd5e1}
+.toggle button[aria-pressed="true"]{background:#1d4ed8;color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.88rem;margin:4px 0 8px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:22px;height:0;border-top:3px solid}
+.legend i.dash{border-top:2px dashed var(--half)}
+#chartwrap{position:relative;width:100%}
+svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.tip{position:absolute;pointer-events:none;background:rgba(17,24,39,.94);color:#fff;font-size:.82rem;padding:6px 9px;border-radius:6px;white-space:nowrap;display:none;z-index:2}
+.tip b{display:block;margin-bottom:2px}
+.note{color:var(--muted);font-size:.9rem}
+.ctx{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:12px}
+.ctx div{border:1px dashed #cbd5e1;border-radius:8px;padding:9px 11px;font-size:.88rem;background:#fbfdff}
+.ctx b{display:block}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{background:#f1f5f9;position:sticky;top:0}
+tr.hl td{background:#eff6ff;font-weight:600}
+tr.half td{background:#fef2f2}
+footer{margin-top:28px;color:var(--muted);font-size:.85rem}
+a{color:#1d4ed8}
+ul.src li{margin-bottom:6px}
+.callout{border-left:4px solid #93c5fd;background:#eff6ff;padding:10px 14px;border-radius:0 8px 8px 0;font-size:.93rem}
+@media (max-width:600px){h1{font-size:1.3rem} main{padding:14px 10px 36px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Residential electricity cost per kWh: Rochester, Fairport and Skaneateles, 1996–2025</h1>
+<p class="sub">Average residential delivered cost per kWh (supply, delivery and charges combined), from EIA Form 861 utility filings, with 2026 updates.</p>
+
+<h2 style="margin-top:0">When Rochester rates were half of today's</h2>
+<p>Rochester (RG&amp;E) residential customers paid an average of <b>22.01¢ per kWh in 2025</b>, the latest full year in EIA's data. Half of that is 11.00¢. The last year RG&amp;E's average was at or below 11.00¢ was <b>2005, at 10.58¢</b>.</p>
+<p>Rates have kept rising in 2026. One industry site puts RG&amp;E's average at <b>23.88¢ for September 2025 through August 2026</b>. Half of that is 11.94¢, and on that basis the last year at or below half was <b>2009, at 11.52¢</b>. RG&amp;E's average stayed flat, around 11–12¢, from the mid-1990s through 2009, and in the 2010s it ranged from 12.06¢ to 14.22¢.</p>
+
+<div class="kpis">
+  <div class="kpi rge"><div class="v">22.01¢</div><div class="t">RG&amp;E residential average, 2025</div><div class="d">EIA-861: bundled residential revenue divided by sales. Includes supply, delivery and charges.</div></div>
+  <div class="kpi rge"><div class="v">11.00¢</div><div class="t">Half of the 2025 average</div><div class="d">Last year at or below this level: <b>2005 (10.58¢)</b>.</div></div>
+  <div class="kpi rge"><div class="v">23.88¢</div><div class="t">RG&amp;E trailing 12 months, Sep 2025–Aug 2026</div><div class="d">Half is 11.94¢. Last year at or below this level: <b>2009 (11.52¢)</b>.</div></div>
+  <div class="kpi fp"><div class="v">7.80¢</div><div class="t">Fairport Electric, 2025</div><div class="d">EIA-861 residential average. About a third of RG&amp;E's 2025 average.</div></div>
+  <div class="kpi sk"><div class="v">~9.8¢</div><div class="t">Skaneateles Electric, late 2026</div><div class="d">From the village's own example bill, November 2026 (9.79¢), including the purchased power adjustment.</div></div>
+</div>
+
+<h2>Average residential delivered cost per kWh, 1996–2025</h2>
+<div class="card">
+  <div class="toggle" role="group" aria-label="Chart view">
+    <button id="btnAll" aria-pressed="true">All Utilities</button>
+    <button id="btnRge" aria-pressed="false">RG&amp;E Only</button>
+  </div>
+  <div class="legend" id="legend"></div>
+  <div id="chartwrap"><svg id="chart" role="img" aria-label="Line chart of residential electricity cost per kWh, 1996 to 2025"></svg><div class="tip" id="tip"></div></div>
+  <p class="note">Cents per kWh, nominal dollars. The dashed red line marks half of RG&amp;E's 2025 average (11.00¢). The Skaneateles line has gaps because the village filed the EIA short form, which has no residential breakdown, from 2012 to 2018 and from 2020 to 2025. Hover or tap the chart for yearly values.</p>
+  <div class="ctx">
+    <div><b>2026 context: RG&amp;E</b>Trailing 12 months, Sep 2025–Aug 2026: 23.88¢ (energycompany.com). Temporary RG&amp;E rates took effect June 1, 2026 (PSC Case 25-E-0379), about +$3.65/month for a 600 kWh home.</div>
+    <div><b>2026 context: Skaneateles</b>Village example bill, November 2026: $173.55 for 1,772 kWh, or 9.79¢/kWh including the purchased power adjustment. A proposed base-charge increase could bring it to about 13¢.</div>
+    <div><b>2026 context: New York State</b>Statewide residential average over the 12 months through September 2026: 28.69¢ (EIA Electric Power Monthly).</div>
+  </div>
+</div>
+
+<h2>How Fairport and Skaneateles compare</h2>
+<p>Both municipal utilities are far cheaper than RG&amp;E. Fairport averaged 7.80¢ per kWh in 2025, about a third of RG&amp;E's 22.01¢. Its current residential rates, effective December 1, 2025, are a $5.13 monthly customer charge plus 4.48¢ per kWh (6.73¢ for winter use over 1,000 kWh).</p>
+<p>Skaneateles last reported residential figures to EIA in 2019, at 4.18¢. In the other recent years it filed only totals for all customer classes, which averaged 3.20¢ in 2025. A village presentation from November 2026 shows a "typical" residential bill of $173.55 for 1,772 kWh, or 9.79¢ per kWh including the purchased power adjustment. That is still well under half of RG&amp;E's rate. The same presentation proposes raising the base energy charge from 3.40¢ to 5.88¢ per kWh, which the village says would bring that example bill to about 13¢ per kWh.</p>
+
+<h2>New York State comparison</h2>
+<p>The statewide residential average was 26.39¢ in 2025, and half of that is 13.20¢. The last year at or below half was 1993, at 13.17¢. Over the 12 months through September 2026 the statewide average was 28.69¢. Half of that is 14.35¢, and on that basis the last year at or below half was 2003, at 14.31¢. Rochester's RG&amp;E average has stayed below the statewide average in every year shown.</p>
+
+<h2>Data table (¢ per kWh)</h2>
+<div class="tablewrap">
+<table id="tbl">
+<thead><tr><th>Year</th><th>Rochester (RG&amp;E)</th><th>Fairport</th><th>Skaneateles (residential)</th><th>New York State</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<p class="note">Highlighted: 2005 (last RG&amp;E year at or below half of 2025) and 2025. "n/a" means Skaneateles did not report a residential breakdown to EIA that year.</p>
+<p class="note" id="skall"></p>
+
+<h2>Notes and sources</h2>
+<div class="callout"><b>How the averages are calculated.</b> Each utility figure is annual residential revenue divided by residential sales, as reported on EIA Form 861. It is the all-in average actually paid per kWh, including the monthly customer charge, supply, delivery, surcharges and taxes collected by the utility. For RG&amp;E it covers customers who buy supply from RG&amp;E (bundled service). About 14% of RG&amp;E residential customers bought supply from another company in 2025, and their supply cost is not in RG&amp;E's revenue. Figures are nominal, not adjusted for inflation.</div>
+<p class="note"><b>Skaneateles reporting gap:</b> from 2012 to 2018 and from 2020 to 2025 the Village of Skaneateles filed the EIA-861 short form, which reports only totals for all customer classes, so no residential figure is available for those years. The all-customer totals are listed under the table for reference and are not plotted.</p>
+<p>2026: On June 1, 2026 the NY PSC put temporary RG&amp;E electric rates in place, adding about $3.65 a month for a home using 600 kWh (about 2.9% of the total bill), while the rate case (25-E-0379) is still pending. EIA has not yet published 2026 annual utility data. The 23.88¢ trailing figure comes from energycompany.com, whose yearly values match EIA's exactly.</p>
+<ul class="src">
+  <li>U.S. EIA, Form EIA-861 annual detailed data, 1990–2025: <a href="https://www.eia.gov/electricity/data/eia861/">eia.gov/electricity/data/eia861</a></li>
+  <li>U.S. EIA, Electric Power Monthly, Tables 5.6.A and 5.6.B (New York, September 2026): <a href="https://www.eia.gov/electricity/monthly/">eia.gov/electricity/monthly</a></li>
+  <li>NY PSC, Village of Fairport electric tariff amendments, Case 24-E-0328, Appendix H rate sheet: <a href="https://cms9files.revize.com/fairport/Press%20Release%20with%20Rate%20Sheet.pdf">Fairport rate sheet (PDF)</a></li>
+  <li>Village of Skaneateles, "Village Municipal Operations Update: Electric Rate Case Explanation" (PDF created Nov 25, 2026): <a href="https://www.villageofskaneateles.gov/DocumentCenter/View/2719">villageofskaneateles.gov (PDF)</a></li>
+  <li>RG&amp;E temporary electric rates from June 1, 2026, Case 25-E-0379 (PSC, May 14, 2026), as summarized at <a href="https://utilityratewatch.com/utility/rge">utilityratewatch.com/utility/rge</a></li>
+  <li>RG&amp;E trailing 12-month average, Sep 2025–Aug 2026, 23.88¢: <a href="https://energycompany.com/electricity-rates/rge">energycompany.com/electricity-rates/rge</a> (matches EIA annual figures for 2019–2025)</li>
+</ul>
+<footer>Compiled December 19, 2026.</footer>
+</main>
+
+<script>
+const DATA = [
+  [1996, 11.95, 3.38, 4.26, 14.04],[1997, 11.8, 3.11, 4.26, 14.12],[1998, 11.8, 2.86, 4.18, 13.66],
+  [1999, 12.45, 3.12, 4.21, 13.23],[2000, 11.17, 3.01, 4.22, 13.97],[2001, 11.23, 3.06, 4.21, 14.04],
+  [2002, 10.61, 3.11, 4.18, 13.55],[2003, 10.72, 3.28, 4.21, 14.31],[2004, 10.38, 3.23, 4.21, 14.54],
+  [2005, 10.58, 3.52, 4.17, 15.72],[2006, 11.71, 4.2, 4.16, 16.89],[2007, 11.46, 4.83, 4.2, 17.1],
+  [2008, 11.85, 4.82, 3.71, 18.31],[2009, 11.52, 5.06, 4.2, 17.5],[2010, 12.34, 4.52, 5.65, 18.74],
+  [2011, 12.06, 4.87, 5.85, 18.26],[2012, 12.21, 4.63, null, 17.62],[2013, 13.31, 5.04, null, 18.79],
+  [2014, 14.22, 5.71, null, 20.07],[2015, 13.07, 5.23, null, 18.54],[2016, 12.72, 5.06, null, 17.58],
+  [2017, 13.51, 5.19, null, 18.03],[2018, 13.98, 5.74, null, 18.52],[2019, 12.85, 5.55, 4.18, 17.94],
+  [2020, 12.61, 5.72, null, 18.36],[2021, 13.54, 6.55, null, 19.48],[2022, 15.79, 5.93, null, 22.08],
+  [2023, 16.13, 5.53, null, 22.25],[2024, 18.76, 6.69, null, 24.43],[2025, 22.01, 7.8, null, 26.39]
+];
+const SK_ALL = [[2012,5.26],[2013,3.97],[2014,3.74],[2015,3.4],[2016,3.41],[2017,3.54],[2018,3.65],[2020,3.71],[2021,3.53],[2022,6.76],[2023,3.4],[2024,3.43],[2025,3.2]];
+const SERIES = [
+  {key:1, name:"Rochester (RG&E)", color:"#1d4ed8", w:3},
+  {key:2, name:"Fairport Electric", color:"#059669", w:2.2},
+  {key:3, name:"Skaneateles Electric", color:"#d97706", w:2.2},
+  {key:4, name:"New York State average", color:"#6b7280", w:2}
+];
+const HALF = 11.005;
+let view = "all";
+const NS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById("chart"), tip = document.getElementById("tip"), wrap = document.getElementById("chartwrap");
+function el(n, a, t){const e=document.createElementNS(NS,n); for(const k in a) e.setAttribute(k,a[k]); if(t!=null) e.textContent=t; return e;}
+const fmt = v => v==null ? "n/a" : v.toFixed(2) + "¢";
+
+function draw(){
+  const W = Math.max(320, wrap.clientWidth), mobile = W < 600;
+  const H = mobile ? 340 : 460;
+  svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+  svg.innerHTML = "";
+  const m = {l: mobile?36:48, r: mobile?14:24, t: mobile?34:40, b: mobile?40:46};
+  const iw = W-m.l-m.r, ih = H-m.t-m.b;
+  const ymax = 30, step = 5;
+  const x = i => m.l + iw * i / (DATA.length-1);
+  const y = v => m.t + ih * (1 - v/ymax);
+  for(let v=0; v<=ymax; v+=step){
+    svg.appendChild(el("line",{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v),stroke:"#e5e7eb"}));
+    svg.appendChild(el("text",{x:m.l-6,y:y(v)+4,"text-anchor":"end","font-size":mobile?10:12,fill:"#4b5563"}, v+"¢"));
+  }
+  DATA.forEach((r,i)=>{
+    const show = mobile ? (r[0]%5===0 || r[0]===1996 || r[0]===2025) : (r[0]%2===0 || r[0]===2025);
+    if(show) svg.appendChild(el("text",{x:x(i),y:H-m.b+18,"text-anchor":"middle","font-size":mobile?10:12,fill:"#4b5563"}, r[0]));
+  });
+  // half line
+  svg.appendChild(el("line",{x1:m.l,x2:W-m.r,y1:y(HALF),y2:y(HALF),stroke:"#dc2626","stroke-width":1.6,"stroke-dasharray":"6 4"}));
+  svg.appendChild(el("text",{x:W-m.r-4,y:y(HALF)+(mobile?14:16),"text-anchor":"end","font-size":mobile?10:12,fill:"#dc2626","font-weight":600}, "Half of RG&E 2025 (11.00¢)"));
+  const active = view==="all" ? SERIES : [SERIES[0]];
+  active.slice().reverse().forEach(s=>{
+    let d="", pen=false;
+    DATA.forEach((r,i)=>{
+      const v=r[s.key];
+      if(v==null){pen=false;return;}
+      d += (pen?"L":"M") + x(i).toFixed(1) + " " + y(v).toFixed(1) + " ";
+      pen=true;
+    });
+    svg.appendChild(el("path",{d:d,fill:"none",stroke:s.color,"stroke-width":s.w,"stroke-linejoin":"round","stroke-linecap":"round"}));
+    DATA.forEach((r,i)=>{ if(r[s.key]!=null) svg.appendChild(el("circle",{cx:x(i),cy:y(r[s.key]),r:s.key===1?2.6:2,fill:s.color})); });
+  });
+  // annotations
+  const i05 = DATA.findIndex(r=>r[0]===2005), i25 = DATA.length-1;
+  [[i05,"2005: 10.58¢","last at or below half"],[i25,"2025: 22.01¢",null]].forEach(([i,l1,l2])=>{
+    const v = DATA[i][1];
+    svg.appendChild(el("circle",{cx:x(i),cy:y(v),r:6,fill:"#fff",stroke:"#1d4ed8","stroke-width":2.5}));
+  });
+  const a05x = Math.min(Math.max(x(i05)+8, m.l+4), W-m.r-120);
+  svg.appendChild(el("text",{x:a05x,y:y(10.58)+ (mobile?34:40),"font-size":mobile?10:12.5,fill:"#1d4ed8","font-weight":600},"2005: 10.58¢"));
+  if(!mobile) svg.appendChild(el("text",{x:a05x,y:y(10.58)+56,"font-size":12,fill:"#1d4ed8"},"last at or below half"));
+  else svg.appendChild(el("text",{x:a05x,y:y(10.58)+46,"font-size":10,fill:"#1d4ed8"},"last ≤ half"));
+  svg.appendChild(el("text",{x:x(i25)-8,y:y(22.01)-12,"text-anchor":"end","font-size":mobile?10:12.5,fill:"#1d4ed8","font-weight":600},"RG&E 2025: 22.01¢"));
+  // hover
+  const guide = el("line",{y1:m.t,y2:m.t+ih,stroke:"#94a3b8","stroke-dasharray":"3 3",visibility:"hidden"});
+  svg.appendChild(guide);
+  const hit = el("rect",{x:m.l-10,y:m.t,width:iw+20,height:ih,fill:"transparent"});
+  svg.appendChild(hit);
+  function move(ev){
+    const rect = svg.getBoundingClientRect();
+    const px = (ev.clientX - rect.left) * W / rect.width;
+    let i = Math.round((px - m.l) / iw * (DATA.length-1));
+    i = Math.max(0, Math.min(DATA.length-1, i));
+    const r = DATA[i];
+    guide.setAttribute("x1", x(i)); guide.setAttribute("x2", x(i)); guide.setAttribute("visibility","visible");
+    let h = "<b>" + r[0] + "</b>RG&E: " + fmt(r[1]);
+    if(view==="all") h += "<br>Fairport: " + fmt(r[2]) + "<br>Skaneateles: " + fmt(r[3]) + "<br>NY State: " + fmt(r[4]);
+    tip.innerHTML = h; tip.style.display = "block";
+    const cx = x(i) * rect.width / W, wr = wrap.getBoundingClientRect();
+    let left = cx + 12; if(left + tip.offsetWidth > wr.width) left = cx - tip.offsetWidth - 12;
+    tip.style.left = Math.max(0,left) + "px";
+    tip.style.top = Math.max(0, (y(r[1]) * rect.height / H) - tip.offsetHeight - 8) + "px";
+  }
+  hit.addEventListener("pointermove", move);
+  hit.addEventListener("pointerdown", move);
+  hit.addEventListener("pointerleave", ()=>{ tip.style.display="none"; guide.setAttribute("visibility","hidden"); });
+  // legend
+  const lg = document.getElementById("legend");
+  lg.innerHTML = active.map(s=>'<span><i style="border-color:'+s.color+'"></i>'+s.name+'</span>').join("") + '<span><i class="dash"></i>Half of RG&E 2025 (11.00¢)</span>';
+}
+function setView(v){ view=v; document.getElementById("btnAll").setAttribute("aria-pressed", v==="all"); document.getElementById("btnRge").setAttribute("aria-pressed", v==="rge"); draw(); }
+document.getElementById("btnAll").onclick = ()=>setView("all");
+document.getElementById("btnRge").onclick = ()=>setView("rge");
+window.addEventListener("resize", draw);
+
+// table
+const tb = document.querySelector("#tbl tbody");
+DATA.forEach(r=>{
+  const tr = document.createElement("tr");
+  if(r[0]===2005) tr.className="half"; if(r[0]===2025) tr.className="hl";
+  tr.innerHTML = "<td>"+r[0]+"</td><td>"+r[1].toFixed(2)+"</td><td>"+r[2].toFixed(2)+"</td><td>"+(r[3]==null?"n/a":r[3].toFixed(2))+"</td><td>"+r[4].toFixed(2)+"</td>";
+  tb.appendChild(tr);
+});
+document.getElementById("skall").textContent = "Skaneateles, all customer classes combined, from the EIA-861 short form, for years without a residential breakdown: " + SK_ALL.map(s=>s[0]+": "+s[1].toFixed(2)).join(", ") + ".";
+draw();
+</script>
+</body>
+</html>
